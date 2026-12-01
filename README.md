@@ -58,6 +58,7 @@ Ubuntu 24.04 LTS и Debian 12/13 являются целевыми
 Для Ubuntu и Debian:
 
 ```bash
+chmod +x install.sh run.sh
 bash install.sh
 ```
 
